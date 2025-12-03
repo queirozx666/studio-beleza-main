@@ -1,0 +1,116 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background-color: #f3f3f3; 
+    color: #f3f3f3; 
+}
+
+header {
+    background-color: #1c1947; 
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-family: sans-serif;
+    font-size: 60px;
+    color: #f3f3f3;
+    -webkit-text-stroke-color: black;
+    -webkit-text-stroke-width: 3px;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #ffffff; 
+    font-size: 18px;
+}
+
+.banner {
+    background-image: url('https://via.placeholder.com/1200x400'); 
+    height: 400px;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #1c1947; 
+    font-size: 36px;
+    text-align: center;
+}
+
+.services {
+    background-color: #1c1947; 
+    padding: 40px;
+    line-height: 1.1;
+}
+
+.services p {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.team {
+    background-color: #f3f3f3; 
+    padding: 40px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.team div {
+    text-align: center;
+}
+
+.team img {
+    width: 200px;
+    height: 200px;
+    margin-bottom: 10px;
+    border: #1c1947 3px solid;
+    border-radius: 5px;
+}
+
+.team p {
+    font-family: sans-serif;
+    font-size: 20px;
+    color: #1c1947;
+}
+
+.contact {
+    background-color: #f3f3f3; 
+    padding: 40px;
+    color: #1c1947; 
+}
+
+.contact input, .contact textarea {
+    display: block;
+    width: 80%;
+    margin-bottom: 10px;
+    padding: 5px;
+    border: 1px solid #1c1947; 
+    border-radius: 10px;
+}
+
+.contact button {
+    background-color: #1c1947; 
+    color: #f3f3f3;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+footer {
+    background-color: #1c1947;
+    text-align: center;
+    padding: 20px;
+    font-family: sans-serif;
+}
+
+footer a {
+    color: #51dddd;
+    text-decoration: none;
+    margin: 0 5px;
+}
